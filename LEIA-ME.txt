@@ -1,0 +1,9 @@
+UPLOAD DIRETO NO GITHUB PAGES
+
+Envie TODOS os arquivos e pastas desta pasta diretamente para a raiz do repositório.
+O arquivo index.html precisa ficar na raiz, no mesmo nível de assets/ e photos/.
+
+Depois, ative GitHub Pages em:
+Settings > Pages > Deploy from a branch > main > /(root)
+
+Não coloque estes arquivos dentro de outra pasta no repositório.
